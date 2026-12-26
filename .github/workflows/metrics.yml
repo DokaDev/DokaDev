@@ -15,8 +15,8 @@ jobs:
           filename: metrics.plugin.traffic.svg
           token: ${{ secrets.METRICS_TOKEN }}
           base: repositories
-          repositories: 200
-          repositories_batch: 25
+          repositories: 50
+          repositories_batch: 50
           plugin_traffic: yes
   languages:
     runs-on: ubuntu-latest
